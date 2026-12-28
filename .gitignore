@@ -75,3 +75,10 @@ desktop.ini
 
 .idea/
 .vscode/
+# ==========================================
+# WordPress uploads and generated data
+# Managed separately from Git
+# ==========================================
+
+/wp-content/uploads/*
+!/wp-content/uploads/.gitkeep
