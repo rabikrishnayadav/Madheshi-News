@@ -1,0 +1,77 @@
+# ==========================================
+# Environment-specific configuration
+# ==========================================
+
+/wp-config.php
+/wp-config-local.php
+/wp-config-staging.php
+/wp-config-production.php
+
+/.env
+/.env.*
+!/.env.example
+
+
+# ==========================================
+# Hosting-specific files
+# ==========================================
+
+/.well-known/
+/googlef80de3e7d611d5c5.html
+
+
+# ==========================================
+# WordPress uploaded media
+# Exclude all year folders starting with 202
+# ==========================================
+
+/wp-content/uploads/202*/
+
+
+# ==========================================
+# WordPress cache and temporary files
+# ==========================================
+
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/upgrade-temp-backup/
+/wp-content/debug.log
+
+/wp-content/ai1wm-backups/
+/wp-content/updraft/
+/wp-content/backup*/
+
+
+# ==========================================
+# Database backups
+# ==========================================
+
+/backups/
+/database-backups/
+/*.sql
+/*.sql.gz
+
+
+# ==========================================
+# Logs
+# ==========================================
+
+*.log
+/error_log
+
+
+# ==========================================
+# Temporary and operating system files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# ==========================================
+# Editor and IDE files
+# ==========================================
+
+.idea/
+.vscode/
